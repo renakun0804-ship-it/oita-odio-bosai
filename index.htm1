@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>大分市 音声防災ガイド</title>
+
+  <style>
+
+    body {
+
+      font-family: sans-serif;
+
+      background: #f3f7fb;
+
+      color: #222;
+
+      margin: 0;
+
+      padding: 20px;
+
+      line-height: 1.8;
+
+    }
+
+    header {
+
+      background: #174a78;
+
+      color: white;
+
+      text-align: center;
+
+      padding: 25px 15px;
+
+      border-radius: 12px;
+
+    }
+
+    h1 {
+
+      font-size: 28px;
+
+      margin: 0;
+
+    }
+
+    .intro {
+
+      font-size: 18px;
+
+      text-align: center;
+
+      margin: 20px 0;
+
+    }
+
+    section {
+
+      background: white;
+
+      padding: 18px;
+
+      margin: 18px 0;
+
+      border-radius: 12px;
+
+      border: 2px solid #174a78;
+
+    }
+
+    h2 {
+
+      font-size: 22px;
+
+      color: #174a78;
+
+    }
+
+    p {
+
+      font-size: 18px;
+
+    }
+
+    button {
+
+      width: 100%;
+
+      min-height: 60px;
+
+      padding: 14px;
+
+      margin-top: 10px;
+
+      border: none;
+
+      border-radius: 10px;
+
+      background: #174a78;
+
+      color: white;
+
+      font-size: 20px;
+
+      font-weight: bold;
+
+      cursor: pointer;
+
+    }
+
+    button:focus-visible,
+
+    a:focus-visible {
+
+      outline: 4px solid #e49b00;
+
+      outline-offset: 4px;
+
+    }
+
+    .stop {
+
+      background: #a52b2b;
+
+    }
+
+    .links a {
+
+      display: block;
+
+      font-size: 18px;
+
+      margin: 15px 0;
+
+      color: #064f9e;
+
+    }
+
+    footer {
+
+      text-align: center;
+
+      margin-top: 30px;
+
+      font-size: 15px;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<header>
+
+  <h1>大分市 音声防災ガイド</h1>
+
+  <p>音声で防災情報を確認できます</p>
+
+</header>
+
+<p class="intro">
+
+  災害が起きる前に、避難方法や備えを確認しましょう。
+
+  聞きたい項目のボタンを押してください。
+
+</p>
+
+<main>
+
+<section>
+
+  <h2>1. 地震が起きたとき</h2>
+
+  <p>
+
+    地震が発生したら、まず落ち着いて身の安全を確保しましょう。
+
+    頭を守り、丈夫な机の下などに避難してください。
+
+    揺れが収まったら、周囲の状況を確認し、必要に応じて避難しましょう。
+
+  </p>
+
+  <button onclick="speakText(this)">
+
+    地震のときの行動を聞く
+
+  </button>
+
+</section>
+
+<section>
+
+  <h2>2. 津波から身を守る</h2>
+
+  <p>
+
+    海や川の近くで強い揺れや長い揺れを感じたら、
+
+    津波警報を待たずに、すぐに高い場所へ避難してください。
+
+    津波は何度も押し寄せることがあります。
+
+    警報が解除されるまで安全な場所にとどまりましょう。
+
+  </p>
+
+  <button onclick="speakText(this)">
+
+    津波からの避難方法を聞く
+
+  </button>
+
+</section>
+
+<section>
+
+  <h2>3. 避難場所を確認する</h2>
+
+  <p>
+
+    日頃から自宅や学校、職場の近くにある避難場所を確認しましょう。
+
+    災害の種類によって避難できる場所が異なります。
+
+    実際に歩いて避難経路を確認しておくことも大切です。
+
+  </p>
+
+  <button onclick="speakText(this)">
+
+    避難場所について聞く
+
+  </button>
+
+</section>
+
+<section>
+
+  <h2>4. 日頃からの備え</h2>
+
+  <p>
+
+    水や食料、常備薬、懐中電灯、携帯電話の充電器などを準備しましょう。
+
+    視覚障害のある人は、白杖や普段使っている補助具、
+
+    必要な情報を音声で確認できる機器なども確認しておきましょう。
+
+    家族や周囲の人と避難方法を話し合っておくことも大切です。
+
+  </p>
+
+  <button onclick="speakText(this)">
+
+    日頃からの備えを聞く
+
+  </button>
+
+</section>
+
+<section class="links">
+
+  <h2>大分市の公式防災情報</h2>
+
+  <p>最新の避難場所やハザードマップはこちらから確認できます。</p>
+
+  <a href="https://www.city.oita.oita.jp/" target="_blank" rel="noopener">
+
+    大分市公式ホームページ
+
+  </a>
+
+  <a href="https://www.pref.oita.jp/" target="_blank" rel="noopener">
+
+    大分県公式ホームページ
+
+  </a>
+
+</section>
+
+</main>
+
+<button class="stop" onclick="stopSpeech()">
+
+  音声を停止する
+
+</button>
+
+<footer>
+
+  <p>このページは防災情報を確認するための補助ツールです。</p>
+
+  <p>緊急時は自治体や気象庁などの最新情報に従ってください。</p>
+
+</footer>
+
+<script>
+
+  let currentSpeech = null;
+
+  function speakText(button) {
+
+    stopSpeech();
+
+    const section = button.closest("section");
+
+    const text = section.querySelector("p").innerText;
+
+    currentSpeech = new SpeechSynthesisUtterance(text);
+
+    currentSpeech.lang = "ja-JP";
+
+    currentSpeech.rate = 0.9;
+
+    currentSpeech.pitch = 1;
+
+    window.speechSynthesis.speak(currentSpeech);
+
+  }
+
+  function stopSpeech() {
+
+    window.speechSynthesis.cancel();
+
+    currentSpeech = null;
+
+  }
+
+</script>
+
+</body>
+
+</html>
